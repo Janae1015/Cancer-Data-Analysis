@@ -54,7 +54,7 @@ This project demonstrates how SQL and Power BI can transform healthcare data int
 ![Cancer Overview](Cancer_overview.png)
 
 ### Page 2: Demographic Analysis
-![Demographic Analysis](Demographic_analysis.png)
+![Demographic Analysis](Demographic_analysis2.png)
 
 ### Page 3: Cancer Types and Trends
 ![Cancer Types and Trends](Cancer_types_and_trends.png)
