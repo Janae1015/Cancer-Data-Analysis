@@ -48,6 +48,18 @@ This independent healthcare data analytics project explores cancer incidence, mo
 ## Conclusion
 This project demonstrates how SQL and Power BI can transform healthcare data into meaningful visual insights to support population health analysis and informed healthcare decision-making.
 
+## Dashboard Preview
+
+### Page 1: Cancer Overview
+![Cancer Overview](Cancer_overview.png)
+
+### Page 2: Demographic Analysis
+![Demographic Analysis](Demographic_analysis.png)
+
+### Page 3: Cancer Types and Trends
+![Cancer Types and Trends](Cancer_types_and_trends.png)
+
+
 ## Author
 Janae Bandy
 Master of Science in Health Informatics Student
